@@ -1,4 +1,4 @@
-cd c:/ //direktori partisi hardis
+`cd c:/` //direktori partisi hardis
 
 `cd xampp` //direktori folder xampp
 
